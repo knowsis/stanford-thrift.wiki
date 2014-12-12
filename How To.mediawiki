@@ -1,0 +1,11 @@
+Jars to add:
+
+* libthrift
+* log4j
+* slf4j-api
+* stanford-corenlp-models
+* stanford-corenlp
+
+Step 1: edit corenlp.thrift to add additional methods
+
+Step 2: <code> thrift --gen <language> <Thrift filename> </code>
