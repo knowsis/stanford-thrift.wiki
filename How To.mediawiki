@@ -6,6 +6,14 @@ Jars to add:
 * stanford-corenlp-models
 * stanford-corenlp
 
-Step 1: edit corenlp.thrift to add additional methods
+Step 1: edit the thrift file to add additional methods
 
-Step 2: <code> thrift --gen <language> <Thrift filename> </code>
+<code> corenlp.thrift </code>
+
+Step 2: generate code in a language based on the thrift file 
+
+<code> thrift --gen <language> <Thrift filename> </code>
+
+Step 3: start the server (in the scripts folder)
+
+<code> start_server.sh <port> <heapsize> <config file> </code>
