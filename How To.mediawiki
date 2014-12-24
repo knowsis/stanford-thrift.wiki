@@ -2,11 +2,11 @@
 
 Jars to add:
 
-* libthrift
-* log4j
-* slf4j-api
-* stanford-corenlp-models
-* stanford-corenlp
+* libthrift (tested with libthrift-0.9.2.jar)
+* log4j (tested with log4j-1.2.17.jar)
+* slf4j-api (tested with slf4j-api-1.7.7.jar)
+* stanford-corenlp-models (tested with stanford-corenlp-3.5.0-models.jar)
+* stanford-corenlp (tested with stanford-corenlp-3.5.0.jar)
 
 Step 1: edit the thrift file to add additional methods
 
