@@ -1,4 +1,5 @@
 ! requires Java 8
+(due to Stanford CoreNLP - v3.5.0: 2014-10-31	Upgrade to Java 1.8; add annotators for dependency parsing, relation extraction)
 
 Jars to add:
 
