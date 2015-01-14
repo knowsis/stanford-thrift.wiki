@@ -4,7 +4,7 @@
 
 for Java 7 use Stanford CoreNLP v3.4.1:2014-08-27 Spanish models added. Last version to support Java 6 and Java 7.
 
-**update**: the methods that made use of Java 8 were commented out -> string lexicalize_parse_tree(1:string tree)
+**update**: the methods that made use of Java 8 were commented out -> <code>string lexicalize_parse_tree(1:string tree)</code>
 
 ### Jars to add
 
