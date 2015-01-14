@@ -21,3 +21,11 @@ Step 2: generate code in a language based on the thrift file
 Step 3: start the server (in the scripts folder)
 
 <code> start_server.sh <port> <heapsize> <config file> </code>
+
+### In IntelliJ IDEA
+
+Step 1. Open the project from the pom.xml file
+
+Step 2: <code>mvn package</code>
+
+Step 3: 
