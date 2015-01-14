@@ -2,13 +2,15 @@
 
 for Java 7 use Stanford CoreNLP v3.4.1:2014-08-27 Spanish models added. Last version to support Java 6 and Java 7.
 
-Jars to add:
+### Jars to add
 
 * libthrift (tested with libthrift-0.9.2.jar)
 * log4j (tested with log4j-1.2.17.jar)
 * slf4j-api (tested with slf4j-api-1.7.7.jar)
 * stanford-corenlp-models (tested with stanford-corenlp-3.5.0-models.jar)
 * stanford-corenlp (tested with stanford-corenlp-3.5.0.jar)
+
+### Using Thrift
 
 Step 1: edit the thrift file to add additional methods
 
@@ -24,13 +26,15 @@ Step 3: start the server (in the scripts folder)
 
 ### In IntelliJ IDEA
 
-Step 1. Open the project from the pom.xml file
+Open the project from the pom.xml file
 
-Step 2: Compile <code>mvn package</code>
+### Using Maven
 
-Step 3: Start server <code>./scripts/start_server.sh 1025 2g ./scripts/config</code>
+Step 1: Compile <code>mvn package</code>
 
-Step 4: Try any of the clients, e.g. the Python tokenizer_client
+Step 2: Start server <code>./scripts/start_server.sh 1025 2g ./scripts/config</code>
+
+Step 3: Try any of the clients, e.g. the Python tokenizer_client
 
 **prerequisites**: a virtualenv (assume it's .env)
 
