@@ -1,6 +1,10 @@
+### Notes on Java version
+
 ! requires Java 8 (due to Stanford CoreNLP - v3.5.0: 2014-10-31	Upgrade to Java 1.8; add annotators for dependency parsing, relation extraction)
 
 for Java 7 use Stanford CoreNLP v3.4.1:2014-08-27 Spanish models added. Last version to support Java 6 and Java 7.
+
+### update: the methods that made use of Java 8 were commented out -> string lexicalize_parse_tree(1:string tree)
 
 ### Jars to add
 
