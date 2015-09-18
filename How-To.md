@@ -49,3 +49,5 @@ activate virtualenv, make sure Python thrift code is in PYTHONPATH, run client
 <code>export PYTHONPATH="./genpy/"</code>
 
 <code>python ./scripts/tokenizer_client.py localhost 1025</code>
+
+### Using Gradle
