@@ -23,6 +23,10 @@ In case you get "ImportError: No module named corenlp", make sure you add:
 
 `export PYTHONPATH=$PYTHONPATH:./build/thrift/py/knowsis`
 
+The .jar stanford-thrift file is located in:
+
+`./build/libs`
+
 
 
 
