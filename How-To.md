@@ -34,20 +34,8 @@ Open the project from the pom.xml file
 
 ### Using Maven
 
-Step 1: Compile <code>mvn package</code>
-
-Step 2: Start server <code>./scripts/start_server.sh 1025 2g ./scripts/config</code>
-
-Step 3: Try any of the clients, e.g. the Python tokenizer_client
-
-**prerequisites**: a virtualenv (assume it's .env)
-
-activate virtualenv, make sure Python thrift code is in PYTHONPATH, run client 
-
-<code>source .env/bin/activate</code>
-
-<code>export PYTHONPATH="./genpy/"</code>
-
-<code>python ./scripts/tokenizer_client.py localhost 1025</code>
+Compile <code>mvn package</code>
 
 ### Using Gradle
+
+Compile <code> ./gradlew </code>
