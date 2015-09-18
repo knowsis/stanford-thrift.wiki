@@ -39,3 +39,10 @@ Compile <code>mvn package</code>
 ### Using Gradle
 
 Compile <code> ./gradlew </code>
+
+### Releasing
+
+* "git hf release" as normal
+* update pip version in requirements.txt
+* updated version number in stack json for corenlp to download jar
+* check s3 permissions of file in s3://artifacts.knowsis.com
