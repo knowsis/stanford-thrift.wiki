@@ -42,7 +42,7 @@ Compile <code> ./gradlew </code>
 
 ### Releasing
 
-* "git hf release" as normal
+* "git hf release" as normal - the build needs to be triggered manually
 * update pip version in requirements.txt of corenlp
 * updated version number in stack json for corenlp to download jar
 * check s3 permissions of file in s3://artifacts.knowsis.com
