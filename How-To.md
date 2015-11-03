@@ -1,3 +1,6 @@
+### Which branch to use
+Use the `operational` branch if you only want to use the code and don't make contributions.
+
 ### Notes on Java version
 
 ! requires Java 8 (due to Stanford CoreNLP - v3.5.0: 2014-10-31	Upgrade to Java 1.8; add annotators for dependency parsing, relation extraction)
